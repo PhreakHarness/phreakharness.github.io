@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["593LGH35GS.com.personalailabs.phreakharness"],
+        "components": [
+          { "/": "/contact/*", "comment": "Invitation links" },
+          { "/": "/oauth/callback", "comment": "OAuth redirect" }
+        ]
+      }
+    ]
+  }
+}
