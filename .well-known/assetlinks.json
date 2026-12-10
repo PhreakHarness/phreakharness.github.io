@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.personalailabs.phreakharness",
+      "sha256_cert_fingerprints": [
+        "E5:51:95:4A:B4:F2:12:35:2B:80:07:5A:1D:26:0C:88:A5:2B:43:50:DA:73:C9:78:96:74:CA:A6:3C:76:BD:89"
+      ]
+    }
+  }
+]
